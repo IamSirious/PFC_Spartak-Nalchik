@@ -1,0 +1,182 @@
+{
+  "league_name": "ПРЕМЬЕР-ЛИГА",
+  "season": "2008",
+  "standings": [
+    {
+      "rank": 1,
+      "team": "РУБИН",
+      "played_games": 30,
+      "wins": 18,
+      "draws": 6,
+      "losses": 6,
+      "goals_scored": 44,
+      "goals_conceded": 26,
+      "points": 60
+    },
+    {
+      "rank": 2,
+      "team": "ЦСКА",
+      "played_games": 30,
+      "wins": 16,
+      "draws": 8,
+      "losses": 6,
+      "goals_scored": 53,
+      "goals_conceded": 24,
+      "points": 56
+    },
+    {
+      "rank": 3,
+      "team": "ДИНАМО",
+      "played_games": 30,
+      "wins": 15,
+      "draws": 9,
+      "losses": 6,
+      "goals_scored": 41,
+      "goals_conceded": 29,
+      "points": 54
+    },
+    {
+      "rank": 4,
+      "team": "АМКАР",
+      "played_games": 30,
+      "wins": 14,
+      "draws": 9,
+      "losses": 7,
+      "goals_scored": 31,
+      "goals_conceded": 22,
+      "points": 51
+    },
+    {
+      "rank": 5,
+      "team": "ЗЕНИТ",
+      "played_games": 30,
+      "wins": 12,
+      "draws": 12,
+      "losses": 6,
+      "goals_scored": 59,
+      "goals_conceded": 37,
+      "points": 48
+    },
+    {
+      "rank": 6,
+      "team": "КРЫЛЬЯ СОВЕТОВ",
+      "played_games": 30,
+      "wins": 12,
+      "draws": 12,
+      "losses": 6,
+      "goals_scored": 46,
+      "goals_conceded": 28,
+      "points": 48
+    },
+    {
+      "rank": 7,
+      "team": "ЛОКОМОТИВ",
+      "played_games": 30,
+      "wins": 13,
+      "draws": 8,
+      "losses": 9,
+      "goals_scored": 37,
+      "goals_conceded": 32,
+      "points": 47
+    },
+    {
+      "rank": 8,
+      "team": "СПАРТАК М",
+      "played_games": 30,
+      "wins": 11,
+      "draws": 11,
+      "losses": 8,
+      "goals_scored": 43,
+      "goals_conceded": 39,
+      "points": 44
+    },
+    {
+      "rank": 9,
+      "team": "МОСКВА",
+      "played_games": 30,
+      "wins": 9,
+      "draws": 11,
+      "losses": 10,
+      "goals_scored": 34,
+      "goals_conceded": 36,
+      "points": 38
+    },
+    {
+      "rank": 10,
+      "team": "ТЕРЕК",
+      "played_games": 30,
+      "wins": 9,
+      "draws": 8,
+      "losses": 13,
+      "goals_scored": 28,
+      "goals_conceded": 42,
+      "points": 35
+    },
+    {
+      "rank": 11,
+      "team": "САТУРН",
+      "played_games": 30,
+      "wins": 7,
+      "draws": 12,
+      "losses": 11,
+      "goals_scored": 26,
+      "goals_conceded": 30,
+      "points": 33
+    },
+    {
+      "rank": 12,
+      "team": "СПАРТАК Нч",
+      "played_games": 30,
+      "wins": 8,
+      "draws": 8,
+      "losses": 14,
+      "goals_scored": 30,
+      "goals_conceded": 39,
+      "points": 32
+    },
+    {
+      "rank": 13,
+      "team": "ТОМЬ",
+      "played_games": 30,
+      "wins": 7,
+      "draws": 8,
+      "losses": 15,
+      "goals_scored": 23,
+      "goals_conceded": 39,
+      "points": 29
+    },
+    {
+      "rank": 14,
+      "team": "ХИМКИ",
+      "played_games": 30,
+      "wins": 6,
+      "draws": 9,
+      "losses": 15,
+      "goals_scored": 34,
+      "goals_conceded": 54,
+      "points": 27
+    },
+    {
+      "rank": 15,
+      "team": "ШИННИК",
+      "played_games": 30,
+      "wins": 5,
+      "draws": 7,
+      "losses": 18,
+      "goals_scored": 25,
+      "goals_conceded": 48,
+      "points": 22
+    },
+    {
+      "rank": 16,
+      "team": "ЛУЧ-ЭНЕРГИЯ",
+      "played_games": 30,
+      "wins": 3,
+      "draws": 12,
+      "losses": 15,
+      "goals_scored": 24,
+      "goals_conceded": 53,
+      "points": 21
+    }
+  ]
+}

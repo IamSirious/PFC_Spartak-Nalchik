@@ -1,0 +1,248 @@
+{
+  "league_name": "ПЕРВЫЙ ДИВИЗИОН",
+  "season": "2005",
+  "standings": [
+    {
+      "rank": 1,
+      "team": "ЛУЧ-ЭНЕРГИЯ",
+      "played_games": 42,
+      "wins": 27,
+      "draws": 11,
+      "losses": 4,
+      "goals_scored": 81,
+      "goals_conceded": 32,
+      "points": 92
+    },
+    {
+      "rank": 2,
+      "team": "СПАРТАК Нч",
+      "played_games": 42,
+      "wins": 25,
+      "draws": 11,
+      "losses": 6,
+      "goals_scored": 67,
+      "goals_conceded": 36,
+      "points": 86
+    },
+    {
+      "rank": 3,
+      "team": "КАМАЗ",
+      "played_games": 42,
+      "wins": 26,
+      "draws": 6,
+      "losses": 10,
+      "goals_scored": 80,
+      "goals_conceded": 32,
+      "points": 84
+    },
+    {
+      "rank": 4,
+      "team": "ХИМКИ",
+      "played_games": 42,
+      "wins": 23,
+      "draws": 13,
+      "losses": 6,
+      "goals_scored": 75,
+      "goals_conceded": 36,
+      "points": 82
+    },
+    {
+      "rank": 5,
+      "team": "КУБАНЬ",
+      "played_games": 42,
+      "wins": 23,
+      "draws": 12,
+      "losses": 7,
+      "goals_scored": 55,
+      "goals_conceded": 25,
+      "points": 81
+    },
+    {
+      "rank": 6,
+      "team": "ДИНАМО Мх",
+      "played_games": 42,
+      "wins": 23,
+      "draws": 7,
+      "losses": 12,
+      "goals_scored": 64,
+      "goals_conceded": 41,
+      "points": 76
+    },
+    {
+      "rank": 7,
+      "team": "УРАЛ",
+      "played_games": 42,
+      "wins": 21,
+      "draws": 10,
+      "losses": 11,
+      "goals_scored": 51,
+      "goals_conceded": 34,
+      "points": 73
+    },
+    {
+      "rank": 8,
+      "team": "ОРЕЛ",
+      "played_games": 42,
+      "wins": 17,
+      "draws": 12,
+      "losses": 13,
+      "goals_scored": 55,
+      "goals_conceded": 48,
+      "points": 63
+    },
+    {
+      "rank": 9,
+      "team": "СПАРТАК Чб",
+      "played_games": 42,
+      "wins": 16,
+      "draws": 13,
+      "losses": 13,
+      "goals_scored": 60,
+      "goals_conceded": 53,
+      "points": 61
+    },
+    {
+      "rank": 10,
+      "team": "ЧКАЛОВЕЦ-1936",
+      "played_games": 42,
+      "wins": 15,
+      "draws": 11,
+      "losses": 16,
+      "goals_scored": 51,
+      "goals_conceded": 53,
+      "points": 56
+    },
+    {
+      "rank": 11,
+      "team": "АНЖИ",
+      "played_games": 42,
+      "wins": 14,
+      "draws": 13,
+      "losses": 15,
+      "goals_scored": 47,
+      "goals_conceded": 48,
+      "points": 55
+    },
+    {
+      "rank": 12,
+      "team": "СКА-ЭНЕРГИЯ",
+      "played_games": 42,
+      "wins": 15,
+      "draws": 9,
+      "losses": 18,
+      "goals_scored": 40,
+      "goals_conceded": 43,
+      "points": 54
+    },
+    {
+      "rank": 13,
+      "team": "ДИНАМО Бр",
+      "played_games": 42,
+      "wins": 13,
+      "draws": 13,
+      "losses": 16,
+      "goals_scored": 44,
+      "goals_conceded": 49,
+      "points": 52
+    },
+    {
+      "rank": 14,
+      "team": "ВОЛГАРЬ-ГАЗПРОМ",
+      "played_games": 42,
+      "wins": 14,
+      "draws": 9,
+      "losses": 19,
+      "goals_scored": 50,
+      "goals_conceded": 56,
+      "points": 51
+    },
+    {
+      "rank": 15,
+      "team": "ЛОКОМОТИВ",
+      "played_games": 42,
+      "wins": 14,
+      "draws": 8,
+      "losses": 20,
+      "goals_scored": 57,
+      "goals_conceded": 67,
+      "points": 50
+    },
+    {
+      "rank": 16,
+      "team": "АВАНГАРД",
+      "played_games": 42,
+      "wins": 11,
+      "draws": 15,
+      "losses": 16,
+      "goals_scored": 36,
+      "goals_conceded": 45,
+      "points": 48
+    },
+    {
+      "rank": 17,
+      "team": "ФАКЕЛ",
+      "played_games": 42,
+      "wins": 13,
+      "draws": 7,
+      "losses": 22,
+      "goals_scored": 39,
+      "goals_conceded": 60,
+      "points": 46
+    },
+    {
+      "rank": 18,
+      "team": "МЕТАЛЛУРГ-КУЗБАСС",
+      "played_games": 42,
+      "wins": 10,
+      "draws": 15,
+      "losses": 17,
+      "goals_scored": 48,
+      "goals_conceded": 61,
+      "points": 45
+    },
+    {
+      "rank": 19,
+      "team": "АМУР",
+      "played_games": 42,
+      "wins": 10,
+      "draws": 7,
+      "losses": 25,
+      "goals_scored": 44,
+      "goals_conceded": 70,
+      "points": 37
+    },
+    {
+      "rank": 20,
+      "team": "СОКОЛ",
+      "played_games": 42,
+      "wins": 7,
+      "draws": 10,
+      "losses": 25,
+      "goals_scored": 37,
+      "goals_conceded": 84,
+      "points": 31
+    },
+    {
+      "rank": 21,
+      "team": "МЕТАЛЛУРГ",
+      "played_games": 42,
+      "wins": 7,
+      "draws": 5,
+      "losses": 30,
+      "goals_scored": 40,
+      "goals_conceded": 78,
+      "points": 26
+    },
+    {
+      "rank": 22,
+      "team": "ПЕТРОТРЕСТ",
+      "played_games": 42,
+      "wins": 7,
+      "draws": 5,
+      "losses": 30,
+      "goals_scored": 37,
+      "goals_conceded": 107,
+      "points": 26
+    }
+  ]
+}

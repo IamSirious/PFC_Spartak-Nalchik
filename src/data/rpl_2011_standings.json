@@ -1,0 +1,182 @@
+{
+  "league_name": "ПРЕМЬЕР-ЛИГА",
+  "season": "2011/2012",
+  "standings": [
+    {
+      "rank": 1,
+      "team": "ЗЕНИТ",
+      "played_games": 44,
+      "wins": 24,
+      "draws": 16,
+      "losses": 4,
+      "goals_scored": 85,
+      "goals_conceded": 40,
+      "points": 88
+    },
+    {
+      "rank": 2,
+      "team": "СПАРТАК",
+      "played_games": 44,
+      "wins": 21,
+      "draws": 12,
+      "losses": 11,
+      "goals_scored": 68,
+      "goals_conceded": 48,
+      "points": 75
+    },
+    {
+      "rank": 3,
+      "team": "ЦСКА",
+      "played_games": 44,
+      "wins": 19,
+      "draws": 16,
+      "losses": 9,
+      "goals_scored": 72,
+      "goals_conceded": 47,
+      "points": 73
+    },
+    {
+      "rank": 4,
+      "team": "ДИНАМО",
+      "played_games": 44,
+      "wins": 20,
+      "draws": 12,
+      "losses": 12,
+      "goals_scored": 66,
+      "goals_conceded": 50,
+      "points": 72
+    },
+    {
+      "rank": 5,
+      "team": "АНЖИ",
+      "played_games": 44,
+      "wins": 19,
+      "draws": 13,
+      "losses": 12,
+      "goals_scored": 54,
+      "goals_conceded": 42,
+      "points": 70
+    },
+    {
+      "rank": 6,
+      "team": "РУБИН",
+      "played_games": 44,
+      "wins": 17,
+      "draws": 17,
+      "losses": 10,
+      "goals_scored": 55,
+      "goals_conceded": 41,
+      "points": 68
+    },
+    {
+      "rank": 7,
+      "team": "ЛОКОМОТИВ",
+      "played_games": 44,
+      "wins": 18,
+      "draws": 12,
+      "losses": 14,
+      "goals_scored": 59,
+      "goals_conceded": 48,
+      "points": 66
+    },
+    {
+      "rank": 8,
+      "team": "КУБАНЬ",
+      "played_games": 44,
+      "wins": 15,
+      "draws": 16,
+      "losses": 13,
+      "goals_scored": 50,
+      "goals_conceded": 45,
+      "points": 61
+    },
+    {
+      "rank": 9,
+      "team": "КРАСНОДАР",
+      "played_games": 44,
+      "wins": 16,
+      "draws": 13,
+      "losses": 15,
+      "goals_scored": 58,
+      "goals_conceded": 61,
+      "points": 61
+    },
+    {
+      "rank": 10,
+      "team": "АМКАР",
+      "played_games": 44,
+      "wins": 14,
+      "draws": 13,
+      "losses": 17,
+      "goals_scored": 40,
+      "goals_conceded": 51,
+      "points": 55
+    },
+    {
+      "rank": 11,
+      "team": "ТЕРЕК",
+      "played_games": 44,
+      "wins": 14,
+      "draws": 10,
+      "losses": 20,
+      "goals_scored": 45,
+      "goals_conceded": 62,
+      "points": 52
+    },
+    {
+      "rank": 12,
+      "team": "КРЫЛЬЯ СОВЕТОВ",
+      "played_games": 44,
+      "wins": 12,
+      "draws": 15,
+      "losses": 17,
+      "goals_scored": 33,
+      "goals_conceded": 50,
+      "points": 51
+    },
+    {
+      "rank": 13,
+      "team": "РОСТОВ",
+      "played_games": 44,
+      "wins": 12,
+      "draws": 12,
+      "losses": 20,
+      "goals_scored": 45,
+      "goals_conceded": 61,
+      "points": 48
+    },
+    {
+      "rank": 14,
+      "team": "ВОЛГА",
+      "played_games": 44,
+      "wins": 12,
+      "draws": 5,
+      "losses": 27,
+      "goals_scored": 37,
+      "goals_conceded": 60,
+      "points": 41
+    },
+    {
+      "rank": 15,
+      "team": "ТОМЬ",
+      "played_games": 44,
+      "wins": 8,
+      "draws": 13,
+      "losses": 23,
+      "goals_scored": 30,
+      "goals_conceded": 70,
+      "points": 37
+    },
+    {
+      "rank": 16,
+      "team": "СПАРТАК Нч",
+      "played_games": 44,
+      "wins": 7,
+      "draws": 13,
+      "losses": 24,
+      "goals_scored": 39,
+      "goals_conceded": 60,
+      "points": 34
+    }
+  ]
+}

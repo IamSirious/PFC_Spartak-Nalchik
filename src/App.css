@@ -1,0 +1,253 @@
+/*================================================
+Файл App.css предназначается для стилей конкретного компонента App.
+Здесь хранятся уникальные правила оформления именно для самого верхнего уровня приложения.
+Всё, что относится исключительно к дизайну главного контейнера или общей компоновке компонентов, размещается тут.
+==================================================*/ 
+
+/* Шрифты для заголовков */
+/* Шрифты для заголовков */
+h1, h2, h3, h4, h5, h6, th {
+  font-family: 'PFDinTextCondPro-Bold', sans-serif; /* Используем жирный вариант шрифта */
+}
+/* Если нужно использовать обычный вариант шрифта для заголовков */
+h1.light, h2.light, h3.light, h4.light, h5.light, h6.light {
+  font-family: 'PFDinTextCondPro-Regular', sans-serif; /* Обычный вариант шрифта */
+}
+
+body, p, span {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+}
+
+.match-score-number {
+  font-family: 'PFDinTextCondPro-Bold', sans-serif;
+}
+
+/*--------------------------------------------------------------
+# Navbar / Header
+--------------------------------------------------------------*/
+
+/* Класс для stickiness */
+.header-sticky {
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+}
+
+/* Эффект перехода для nav */
+.nav-disappear {
+	transition: transform 0.3s ease-in-out;
+}
+
+/* Анимация nav */
+@keyframes slideUp {
+	from { transform: translateY(0); }
+	to { transform: translateY(-100%); }
+}
+
+/* Базовые настройки для nav */
+nav.py-2.bg-body-tertiary.border-bottom {
+	transition-duration: 0.3s;
+}
+
+/* Поведения nav при прокрутке */
+body[data-page-offset='scrolled'] nav.py-2.bg-body-tertiary.border-bottom {
+	animation-name: slideUp;
+	animation-timing-function: linear;
+	animation-duration: 0.3s;
+	animation-direction: normal;
+	animation-fill-mode: forwards;
+}
+
+/* Основная настройка для header */
+header {
+	position: relative;
+	margin-top: 0;
+	padding-top: 0;
+}
+
+/* Ставим условие sticky на header */
+header.header-sticky {
+	position: sticky;
+	top: 0;
+	z-index: 1000;
+}
+
+.text-bg-red, .bg-red {
+	background-color: #E61E26;
+}
+
+
+/*--------------------------------------------------------------
+# Chapter / Раздел
+--------------------------------------------------------------*/
+.chapter--meta {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    min-height: 67px;
+}
+.chapter--title {
+    position: relative;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-style: normal;
+    font-weight: 900;
+    font-size: 36px;
+    line-height: 44px;
+    color: #282B33;
+    align-self: self-start;
+}
+.chapter--title:before {
+    z-index: 0;
+    display: block;
+    content: attr(data-title);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-style: normal;
+    font-weight: 900;
+    font-size: 64px;
+    line-height: 78px;
+    color: #EAEAEA;
+    white-space: nowrap;
+}
+.chapter--title span {
+    position: relative;
+	font-size: 32px;
+    z-index: 1;
+}
+
+/*--------------------------------------------------------------
+# Contacts
+--------------------------------------------------------------*/
+
+        .contact-intro {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+            border-left: 3px solid #5cb85c;
+        }
+        
+        .contact-info-panel {
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            transition: box-shadow 0.3s ease;
+        }
+        
+        .contact-info-panel:hover {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .contact-info-header {
+            background-color: #e01a22;
+            color: white;
+            padding: 15px;
+            border-radius: 5px 5px 0 0;
+        }
+        
+        .contact-info-body {
+            padding: 20px;
+        }
+        
+        .contact-info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 10px;
+            background-color: #fafafa;
+            border-radius: 4px;
+        }
+        
+        .contact-info-item:last-child {
+            margin-bottom: 0;
+        }
+        
+        .contact-icon {
+            font-size: 18px;
+            width: 30px;
+            text-align: center;
+            margin-right: 15px;
+            color: #e01a22;
+        }
+        
+        .contact-details {
+            flex: 1;
+        }
+        
+        .contact-label {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 2px;
+        }
+        
+        .contact-value {
+            color: #666;
+            font-size: 14px;
+        }
+
+/*--------------------------------------------------------------
+# Feature
+--------------------------------------------------------------*/
+
+.feature-icon {
+	width: 4rem;
+	height: 4rem;
+	border-radius: .75rem;
+}
+
+.icon-square {
+	width: 3rem;
+	height: 3rem;
+	border-radius: .75rem;
+}
+
+.text-shadow-1 { text-shadow: 0 .125rem .25rem rgba(0, 0, 0, .25); }
+.text-shadow-2 { text-shadow: 0 .25rem .5rem rgba(0, 0, 0, .25); }
+.text-shadow-3 { text-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .25); }
+
+.card-cover {
+	background-repeat: no-repeat;
+	background-position: center center;
+	background-size: cover;
+}
+
+.feature-icon-small {
+	width: 3rem;
+	height: 3rem;
+}
+
+
+.tab-pane{
+	border-bottom:1px solid #ccc; padding-bottom:10px;
+}
+
+
+/*--------------------------------------------------------------
+# MatcheList
+--------------------------------------------------------------*/
+
+		dl {
+			display: flex;
+			margin: 0;
+			padding: 0;
+		}
+		
+		dt {
+			font-size: 1rem;
+			text-align: center;
+			line-height: 1.5;
+		}
+	
+		/* Различная ширина столбцов */
+		dt:nth-child(1) { width: 5%; background-color: #fccbcb; }
+		dt:nth-child(2) { width: 15%; background-color: #cbfccb; }
+		dt:nth-child(3) { width: 20%; background-color: #cbdcfc; }
+		dt:nth-child(4) { width: 5%; background-color: #ffdfba; }
+		dt:nth-child(5) { width: 10%; background-color: #fffacd; padding: 10px; align-items: center; justify-content: center; }
+		dt:nth-child(6) { width: 5%; background-color: #e6e6fa; }
+		dt:nth-child(7) { width: 20%; background-color: #ffe4c4; }
+		dt:nth-child(8) { width: 20%; margin: auto; }

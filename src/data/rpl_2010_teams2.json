@@ -1,0 +1,118 @@
+{
+  "season": "2010",
+  "league": "Russian Premier League",
+  "teams": [
+    {
+      "name": "Алания",
+      "city": "Владикавказ",
+      "stadium": "Республиканский стадион",
+      "logo_url": "https://cdn.premierliga.ru/resources/15/10/club_alv_color_main.svg",
+      "website": "http://www.fc-alaniya.ru/"
+    },
+    {
+      "name": "Амкар",
+      "city": "Пермь",
+      "stadium": "Звезда",
+      "logo_url": "https://cdn.premierliga.ru/resources/15/10/club_amk_color_main.svg",
+      "website": "http://amkarpfc.ru/"
+    },
+    {
+      "name": "Анжи",
+      "city": "Махачкала",
+      "stadium": "Динамо",
+      "logo_url": "https://cdn.premierliga.ru/resources/15/10/club_anj_color_main.svg",
+      "website": "http://anji.ru/"
+    },
+    {
+      "name": "Динамо",
+      "city": "Москва",
+      "stadium": "ВТБ Арена",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Dynamo-Moscow-FC-logo.jpg/120px-Dynamo-Moscow-FC-logo.jpg",
+      "website": "https://fcdynamo.ru/"
+    },
+    {
+      "name": "Зенит",
+      "city": "Санкт-Петербург",
+      "stadium": "Петровский",
+      "logo_url": "https://cdn.premierliga.ru/resources/15/10/club_zen_color_main.svg",
+      "website": "https://fc-zenit.ru/"
+    },
+    {
+      "name": "Крылья Советов",
+      "city": "Самара",
+      "stadium": "Металлург",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Krylia-Sovetov-samara-emblem.png/120px-Krylia-Sovetov-samara-emblem.png",
+      "website": "https://pfcks.ru/"
+    },
+    {
+      "name": "Локомотив",
+      "city": "Москва",
+      "stadium": "Локомотив",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Locomotiv_Moskva_Logo.svg/120px-Locomotiv_Moskva_Logo.svg.png",
+      "website": "https://fclm.ru/"
+    },
+    {
+      "name": "Ростов",
+      "city": "Ростов-на-Дону",
+      "stadium": "Олимп-2",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FCRostov-Emblem.png/120px-FCRostov-Emblem.png",
+      "website": "https://fc-rostov.ru/"
+    },
+    {
+      "name": "Рубин",
+      "city": "Казань",
+      "stadium": "Центральный",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Rubin_Kazan_emblem.png/120px-Rubin_Kazan_emblem.png",
+      "website": "https://rubin-kazan.ru/"
+    },
+    {
+      "name": "Сатурн",
+      "city": "Раменское, Московская область",
+      "stadium": "Сатурн",
+      "logo_url": "/public/assets/icons/club/club_sat.svg",
+      "website": "https://web.archive.org/web/20110611111928/http://saturn-rfcl.ru/" // Сайт больше не доступен
+    },
+    {
+      "name": "Сибирь",
+      "city": "Новосибирск",
+      "stadium": "Спартак",
+      "logo_url": "https://cdn.premierliga.ru/resources/15/10/club_sib_color_main.svg",
+      "website": "http://sibfootball.ru/"
+    },
+    {
+      "name": "Спартак",
+      "city": "Москва",
+      "stadium": "Лужники",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/FC_Spartak_Moscow_logo.svg/120px-FC_Spartak_Moscow_logo.svg.png",
+      "website": "http://spartak.com/"
+    },
+    {
+      "name": "Спартак-Нальчик",
+      "city": "Нальчик",
+      "stadium": "Спартак",
+      "logo_url": "https://cdn.premierliga.ru/resources/15/10/club_nal_color_main.svg",
+      "website": "http://spartak-nalchik.ru/"
+    },
+    {
+      "name": "Терек",
+      "city": "Грозный",
+      "stadium": "Ахмат-Арена",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Terek_Grozny_logo.svg/120px-Terek_Grozny_logo.svg.png",
+      "website": "https://fc-akhmat.ru/"
+    },
+    {
+      "name": "Томь",
+      "city": "Томск",
+      "stadium": "Труд",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Tom_tomsk_fc_logo.png/120px-Tom_tomsk_fc_logo.png",
+      "website": "http://tom-tomsk.ru/"
+    },
+    {
+      "name": "ЦСКА",
+      "city": "Москва",
+      "stadium": "Лужники",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/CSKA_Moscow_logo.svg/120px-CSKA_Moscow_logo.svg.png",
+      "website": "https://pfc-cska.com/"
+    }
+  ]
+}

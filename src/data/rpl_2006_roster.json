@@ -1,0 +1,303 @@
+{
+    "team_id": 1666,
+    "team_full_name": "Спартак-Нальчик",
+    "year": "2006",
+    "roster": [
+        {
+            "number": 35,
+            "position": "вратарь",
+            "full_name": "Сергей Кращенко",
+            "birth_date": "08.02.1970",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 23,
+            "position": "вратарь",
+            "full_name": "Александр Криворучко",
+            "birth_date": "23.09.1984",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 41,
+            "position": "вратарь",
+            "full_name": "Алик Мизаушев",
+            "birth_date": "22.09.1984",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 1,
+            "position": "вратарь",
+            "full_name": "Александр Чихрадзе",
+            "birth_date": "17.08.1985",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 31,
+            "position": "вратарь",
+            "full_name": "Борис Шогенов",
+            "birth_date": "14.06.1986",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 18,
+            "position": "защитник",
+            "full_name": "Денис Евсиков",
+            "birth_date": "19.02.1981",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 2,
+            "position": "защитник",
+            "full_name": "Джефтон Феррейра",
+            "birth_date": "03.01.1982",
+            "nationality": "Бразилия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 10,
+            "position": "защитник",
+            "full_name": "Александр Заруцкий",
+            "birth_date": "24.01.1969",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 3,
+            "position": "защитник",
+            "full_name": "Тимур Битоков",
+            "birth_date": "13.03.1984",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 20,
+            "position": "защитник",
+            "full_name": "Миодраг Джудович",
+            "birth_date": "06.09.1979",
+            "nationality": "Сербия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 43,
+            "position": "защитник",
+            "full_name": "Станислав Дьяченко",
+            "birth_date": "27.09.1984",
+            "nationality": "Украина",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 40,
+            "position": "защитник",
+            "full_name": "Мурат Емкужев",
+            "birth_date": "01.04.1984",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 28,
+            "position": "защитник",
+            "full_name": "Антон Клименко",
+            "birth_date": "27.03.1985",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 4,
+            "position": "защитник",
+            "full_name": "Леонид Кудаев",
+            "birth_date": "29.04.1971",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 22,
+            "position": "защитник",
+            "full_name": "Руслан Мостовой",
+            "birth_date": "02.06.1974",
+            "nationality": "Украина",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 13,
+            "position": "защитник",
+            "full_name": "Анатолий Скворцов",
+            "birth_date": "24.11.1976",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 27,
+            "position": "защитник",
+            "full_name": "Тимур Таукенов",
+            "birth_date": "21.12.1986",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 26,
+            "position": "защитник",
+            "full_name": "Сергей Фетисов",
+            "birth_date": "15.09.1985",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 39,
+            "position": "защитник",
+            "full_name": "Ашамаз Шаков",
+            "birth_date": "07.10.1985",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 74,
+            "position": "защитник",
+            "full_name": "Евгений Шворень",
+            "birth_date": "13.12.1982",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 72,
+            "position": "полузащитник",
+            "full_name": "Марио Юрич",
+            "birth_date": "07.08.1976",
+            "nationality": "Босния",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 6,
+            "position": "полузащитник",
+            "full_name": "Дмитрий Мичков",
+            "birth_date": "22.02.1980",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 5,
+            "position": "полузащитник",
+            "full_name": "Виталий Ланько",
+            "birth_date": "04.04.1977",
+            "nationality": "Беларусь",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 70,
+            "position": "полузащитник",
+            "full_name": "Леван Гвазава",
+            "birth_date": "08.07.1980",
+            "nationality": "Грузия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 30,
+            "position": "полузащитник",
+            "full_name": "Эльдар Гетоков",
+            "birth_date": "04.03.1986",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 7,
+            "position": "полузащитник",
+            "full_name": "Гогита Гогуа",
+            "birth_date": "04.09.1983",
+            "nationality": "Грузия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 38,
+            "position": "полузащитник",
+            "full_name": "Заурбек Конов",
+            "birth_date": "02.01.1985",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 14,
+            "position": "полузащитник",
+            "full_name": "Роман Концедалов",
+            "birth_date": "11.05.1986",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 15,
+            "position": "полузащитник",
+            "full_name": "Аслан Машуков",
+            "birth_date": "04.11.1984",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 9,
+            "position": "полузащитник",
+            "full_name": "Сергей Пилипчук",
+            "birth_date": "26.11.1984",
+            "nationality": "Украина",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 75,
+            "position": "полузащитник",
+            "full_name": "Алексей Тринитацкий",
+            "birth_date": "10.01.1985",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 19,
+            "position": "нападающий",
+            "full_name": "Эдуард Корчагин",
+            "birth_date": "16.01.1979",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 36,
+            "position": "нападающий",
+            "full_name": "Зарамук Бороков",
+            "birth_date": "04.12.1986",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 73,
+            "position": "нападающий",
+            "full_name": "Ираклий Геперидзе",
+            "birth_date": "14.02.1987",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 71,
+            "position": "нападающий",
+            "full_name": "Бен Ньютон",
+            "birth_date": "03.02.1983",
+            "nationality": "Зимбабве",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 11,
+            "position": "нападающий",
+            "full_name": "Андрей Порошин",
+            "birth_date": "30.09.1978",
+            "nationality": "Украина",
+            "photo_url": "/assets/img/players/avatar.png"
+        },
+        {
+            "number": 21,
+            "position": "нападающий",
+            "full_name": "Сергей Сердюков",
+            "birth_date": "10.04.1981",
+            "nationality": "Россия",
+            "photo_url": "/assets/img/players/avatar.png"
+        }
+    ]
+}

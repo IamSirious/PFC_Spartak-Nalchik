@@ -1,0 +1,118 @@
+{
+	"season": "2010",
+	"league": "Russian Premier League",
+	"teams": [
+		{
+			"name": "Алания",
+			"city": "Владикавказ",
+			"stadium": "Республиканский стадион",
+			"logo_url": "/assets/icons/club_alv.svg",
+			"website": "http://www.fc-alaniya.ru/"
+		},
+		{
+			"name": "Амкар",
+			"city": "Пермь",
+			"stadium": "Звезда",
+			"logo_url": "/assets/icons/club_amk.svg",
+			"website": "http://amkarpfc.ru/"
+		},
+		{
+			"name": "Анжи",
+			"city": "Махачкала",
+			"stadium": "Динамо",
+			"logo_url": "/assets/icons/club_anj.svg",
+			"website": "http://anji.ru/"
+		},
+		{
+			"name": "Динамо",
+			"city": "Москва",
+			"stadium": "ВТБ Арена",
+			"logo_url": "/assets/icons/club_dyn.svg",
+			"website": "https://fcdynamo.ru/"
+		},
+		{
+			"name": "Зенит",
+			"city": "Санкт-Петербург",
+			"stadium": "Петровский",
+			"logo_url": "/assets/icons/club_zen.svg",
+			"website": "https://fc-zenit.ru/"
+		},
+		{
+			"name": "Крылья Советов",
+			"city": "Самара",
+			"stadium": "Металлург",
+			"logo_url": "/assets/icons/club_krs.svg",
+			"website": "https://pfcks.ru/"
+		},
+		{
+			"name": "Локомотив",
+			"city": "Москва",
+			"stadium": "Локомотив",
+			"logo_url": "/assets/icons/club_lok.svg",
+			"website": "https://fclm.ru/"
+		},
+		{
+			"name": "Ростов",
+			"city": "Ростов-на-Дону",
+			"stadium": "Олимп-2",
+			"logo_url": "/assets/icons/club_ros.svg",
+			"website": "https://fc-rostov.ru/"
+		},
+		{
+			"name": "Рубин",
+			"city": "Казань",
+			"stadium": "Центральный",
+			"logo_url": "/assets/icons/club_rub.svg",
+			"website": "https://rubin-kazan.ru/"
+		},
+		{
+			"name": "Сатурн",
+			"city": "Раменское, Московская область",
+			"stadium": "Сатурн",
+			"logo_url": "/assets/icons/club_sat.svg",
+			"website": "https://web.archive.org/web/20110611111928/http://saturn-rfcl.ru/"
+		},
+		{
+			"name": "Сибирь",
+			"city": "Новосибирск",
+			"stadium": "Спартак",
+			"logo_url": "/assets/icons/club_sib.svg",
+			"website": "http://sibfootball.ru/"
+		},
+		{
+			"name": "Спартак",
+			"city": "Москва",
+			"stadium": "Лужники",
+			"logo_url": "/assets/icons/club_spa.svg",
+			"website": "http://spartak.com/"
+		},
+		{
+			"name": "Спартак-Нальчик",
+			"city": "Нальчик",
+			"stadium": "Спартак",
+			"logo_url": "/assets/icons/club_nal.svg",
+			"website": "http://spartak-nalchik.ru/"
+		},
+		{
+			"name": "Терек",
+			"city": "Грозный",
+			"stadium": "Ахмат-Арена",
+			"logo_url": "/assets/icons/club_akh.svg",
+			"website": "https://fc-akhmat.ru/"
+		},
+		{
+			"name": "Томь",
+			"city": "Томск",
+			"stadium": "Труд",
+			"logo_url": "/assets/icons/club_tom.svg",
+			"website": "http://tom-tomsk.ru/"
+		},
+		{
+			"name": "ЦСКА",
+			"city": "Москва",
+			"stadium": "Лужники",
+			"logo_url": "/assets/icons/club_cska.svg",
+			"website": "https://pfc-cska.com/"
+		}
+	]
+}

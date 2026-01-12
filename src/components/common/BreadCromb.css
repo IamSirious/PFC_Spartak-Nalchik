@@ -1,0 +1,47 @@
+.breadcromb-area {
+    background: #eee none repeat scroll 0 0;
+    padding: 70px 0;
+    position: relative;
+    text-align: center
+}
+.breadcromb-box h2 {
+    font-family: 'Merriweather', serif;
+    font-size: 29px;
+    font-weight: 700;
+    text-transform: capitalize
+}
+.breadcromb-box > ul {
+    margin-top: 10px;
+}
+.breadcromb-box ul li {
+    display: inline-block;
+    font-weight: 600;
+    margin: 0 4px;
+    text-transform: capitalize;
+}
+.breadcromb-box ul li a i {
+    color: #e01a22;
+    font-size: 20px;
+}
+.breadcromb-area:before {
+    border-color: #e01a22 transparent;
+    border-style: solid;
+    border-width: 65px 60px 0 0;
+    content: "";
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 33.33%;
+}
+.breadcromb-area:after {
+    border-color: #e01a22 transparent;
+    border-style: solid;
+    border-width: 0 0 65px 60px;
+    content: "";
+    height: 100%;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 33.33%;
+}

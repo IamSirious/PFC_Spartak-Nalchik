@@ -1,0 +1,385 @@
+{
+    "tournament": "Чемпионат России по футболу",
+    "league": "Премьер-Лига",
+    "year": "2006",
+    "matches": [
+        {
+            "round": 1,
+            "date": {
+                "day": 18,
+                "month": "марта",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "ЦСКА",
+            "score_home": 0,
+            "score_away": 1
+        },
+        {
+            "round": 2,
+            "date": {
+                "day": 26,
+                "month": "марта",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Спартак",
+            "score_home": 2,
+            "score_away": 2,
+            "goals_home": ["Джудович", "Пилипчук"]
+        },
+        {
+            "round": 3,
+            "date": {
+                "day": 2,
+                "month": "апреля",
+                "year": 2006
+            },
+            "home_team": "Локомотив",
+            "away_team": "Спартак Нч",
+            "score_home": 2,
+            "score_away": 3,
+            "goals_away": ["Пилипчук-2", "Корчагин"]
+        },
+        {
+            "round": 4,
+            "date": {
+                "day": 9,
+                "month": "апреля",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Рубин",
+            "score_home": 3,
+            "score_away": 1,
+            "goals_home": ["Илонго", "Корчагин", "Порошин"]
+        },
+        {
+            "round": 5,
+            "date": {
+                "day": 16,
+                "month": "апреля",
+                "year": 2006
+            },
+            "home_team": "Москва",
+            "away_team": "Спартак Нч",
+            "score_home": 1,
+            "score_away": 1,
+            "goals_away": ["Сердюков"]
+        },
+        {
+            "round": 6,
+            "date": {
+                "day": 23,
+                "month": "апреля",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Зенит",
+            "score_home": 1,
+            "score_away": 1,
+            "goals_home": ["Порошин"]
+        },
+        {
+            "round": 7,
+            "date": {
+                "day": 29,
+                "month": "апреля",
+                "year": 2006
+            },
+            "home_team": "Торпедо",
+            "away_team": "Спартак Нч",
+            "score_home": 2,
+            "score_away": 0
+        },
+        {
+            "round": 8,
+            "date": {
+                "day": 7,
+                "month": "мая",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Динамо",
+            "score_home": 1,
+            "score_away": 0,
+            "goals_home": ["Сердюков"]
+        },
+        {
+            "round": 9,
+            "date": {
+                "day": 13,
+                "month": "мая",
+                "year": 2006
+            },
+            "home_team": "Шинник",
+            "away_team": "Спартак Нч",
+            "score_home": 0,
+            "score_away": 1,
+            "goals_away": ["Ланько"]
+        },
+        {
+            "round": 28,
+            "date": {
+                "day": 6,
+                "month": "июля",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Ростов",
+            "score_home": 3,
+            "score_away": 1,
+            "goals_home": ["Концедалов", "Гогуа", "Корчагин"]
+        },
+        {
+            "round": 10,
+            "date": {
+                "day": 12,
+                "month": "июля",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Томь",
+            "score_home": 1,
+            "score_away": 0,
+            "goals_home": ["Ланько"]
+        },
+        {
+            "round": 11,
+            "date": {
+                "day": 16,
+                "month": "июля",
+                "year": 2006
+            },
+            "home_team": "Сатурн",
+            "away_team": "Спартак Нч",
+            "score_home": 1,
+            "score_away": 4,
+            "goals_away": ["Концедалов", "Корчагин-2", "Сердюков"]
+        },
+        {
+            "round": 12,
+            "date": {
+                "day": 23,
+                "month": "июля",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Амкар",
+            "score_home": 2,
+            "score_away": 1,
+            "goals_home": ["Ланько", "Евсиков"]
+        },
+        {
+            "round": 13,
+            "date": {
+                "day": 31,
+                "month": "июля",
+                "year": 2006
+            },
+            "home_team": "Ростов",
+            "away_team": "Спартак Нч",
+            "score_home": 2,
+            "score_away": 1,
+            "goals_away": ["Порошин"]
+        },
+        {
+            "round": 14,
+            "date": {
+                "day": 6,
+                "month": "августа",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Крылья Советов",
+            "score_home": 1,
+            "score_away": 1,
+            "goals_home": ["Гогуа"]
+        },
+        {
+            "round": 15,
+            "date": {
+                "day": 13,
+                "month": "августа",
+                "year": 2006
+            },
+            "home_team": "Луч-Энергия",
+            "away_team": "Спартак Нч",
+            "score_home": 1,
+            "score_away": 0
+        },
+        {
+            "round": 16,
+            "date": {
+                "day": 19,
+                "month": "августа",
+                "year": 2006
+            },
+            "home_team": "ЦСКА",
+            "away_team": "Спартак Нч",
+            "score_home": 2,
+            "score_away": 1,
+            "goals_away": ["Концедалов"]
+        },
+        {
+            "round": 17,
+            "date": {
+                "day": 27,
+                "month": "августа",
+                "year": 2006
+            },
+            "home_team": "Спартак",
+            "away_team": "Спартак Нч",
+            "score_home": 1,
+            "score_away": 0
+        },
+        {
+            "round": 18,
+            "date": {
+                "day": 10,
+                "month": "сентября",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Локомотив",
+            "score_home": 0,
+            "score_away": 1
+        },
+        {
+            "round": 19,
+            "date": {
+                "day": 17,
+                "month": "сентября",
+                "year": 2006
+            },
+            "home_team": "Рубин",
+            "away_team": "Спартак Нч",
+            "score_home": 0,
+            "score_away": 0
+        },
+        {
+            "round": 20,
+            "date": {
+                "day": 24,
+                "month": "сентября",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Москва",
+            "score_home": 2,
+            "score_away": 2,
+            "goals_home": ["Пилипчук", "Юрич"]
+        },
+        {
+            "round": 21,
+            "date": {
+                "day": 1,
+                "month": "октября",
+                "year": 2006
+            },
+            "home_team": "Зенит",
+            "away_team": "Спартак Нч",
+            "score_home": 4,
+            "score_away": 0
+        },
+        {
+            "round": 22,
+            "date": {
+                "day": 14,
+                "month": "октября",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Торпедо",
+            "score_home": 0,
+            "score_away": 0
+        },
+        {
+            "round": 23,
+            "date": {
+                "day": 20,
+                "month": "октября",
+                "year": 2006
+            },
+            "home_team": "Динамо",
+            "away_team": "Спартак Нч",
+            "score_home": 1,
+            "score_away": 0
+        },
+        {
+            "round": 24,
+            "date": {
+                "day": 24,
+                "month": "октября",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Шинник",
+            "score_home": 2,
+            "score_away": 1,
+            "goals_home": ["Концедалов", "Мостовой"]
+        },
+        {
+            "round": 25,
+            "date": {
+                "day": 29,
+                "month": "октября",
+                "year": 2006
+            },
+            "home_team": "Томь",
+            "away_team": "Спартак Нч",
+            "score_home": 1,
+            "score_away": 0
+        },
+        {
+            "round": 26,
+            "date": {
+                "day": 5,
+                "month": "ноября",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Сатурн",
+            "score_home": 2,
+            "score_away": 0,
+            "goals_home": ["Пилипчук", "Порошин"]
+        },
+        {
+            "round": 27,
+            "date": {
+                "day": 8,
+                "month": "ноября",
+                "year": 2006
+            },
+            "home_team": "Амкар",
+            "away_team": "Спартак Нч",
+            "score_home": 1,
+            "score_away": 0
+        },
+        {
+            "round": 29,
+            "date": {
+                "day": 18,
+                "month": "ноября",
+                "year": 2006
+            },
+            "home_team": "Крылья Советов",
+            "away_team": "Спартак Нч",
+            "score_home": 1,
+            "score_away": 2,
+            "goals_away": ["Гвазава", "Концедалов"]
+        },
+        {
+            "round": 30,
+            "date": {
+                "day": 26,
+                "month": "ноября",
+                "year": 2006
+            },
+            "home_team": "Спартак Нч",
+            "away_team": "Луч-Энергия",
+            "score_home": 0,
+            "score_away": 0
+        }
+    ]
+}
